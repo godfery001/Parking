@@ -1,0 +1,8 @@
+prefix=/home/siegf/Parking/devel
+
+Name: playgrounds
+Description: Description of playgrounds
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

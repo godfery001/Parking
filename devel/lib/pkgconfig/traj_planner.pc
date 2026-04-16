@@ -1,0 +1,8 @@
+prefix=/home/siegf/Parking/devel
+
+Name: traj_planner
+Description: Description of traj_planner
+Version: 0.1.0
+Cflags: -I/home/siegf/Parking/devel/include -I/home/siegf/Parking/src/Plan/traj_planner/include -I/home/siegf/Parking/src/Plan/traj_planner/thirdparty -I/home/siegf/Parking/build/Plan/traj_planner
+Libs: -L${prefix}/lib -ltraj_planner -ltraj_server_ros
+Requires: decomp_ros_utils
